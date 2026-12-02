@@ -40,7 +40,7 @@ Features
 * High quality clock recovery using on-board PLL
 * Flexible clock reference (external pin or internal source)
 * Low resource usage
-* Optional Sigma-Delta Modulator in software or hardware (hardware core-400 only)
+* Optional Sigma-Delta Modulator in software or hardware (hardware xcore-400 only)
 * Fixed output clock option for typical audio master clocks
 
 ************
